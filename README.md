@@ -1,4 +1,4 @@
-![ComfyUI MiniMax H3 on Modal](img/banner.jpg)
+![ComfyUI MiniMax H3 on Modal](img/banner.jpeg)
 
 # ComfyUI - MiniMax H3 on Modal
 
