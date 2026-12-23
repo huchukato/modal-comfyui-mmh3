@@ -2,6 +2,11 @@
 
 # ComfyUI - MiniMax H3 on Modal
 
+[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-blue)](#-quick-start)
+[![Modal](https://img.shields.io/badge/Modal-Serverless%20GPU-7c5cff)](https://modal.com)
+[![GPU](https://img.shields.io/badge/GPU-L40S%2048GB-009688)](#%EF%B8%8F-requirements)
+[![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=7c5cff)](https://discord.gg/kFJ26Hvazm) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-7c5cff?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/S6S21U9QDE)
+
 The `huchukato/comfyui-qwenvl-runpod:cu13-mmh3` image deployed as an
 interactive ComfyUI on [Modal](https://modal.com) — QwenVL-Mod + MiniMax H3
 video+audio with Qwen3.5 auto-prompting, same node packs and models as the
