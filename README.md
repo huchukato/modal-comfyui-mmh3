@@ -16,6 +16,8 @@ RunPod template, in your browser, billed per GPU-second.
 
 ## 🚀 Quick Start
 
+No git? Grab the [latest release ZIP](https://github.com/huchukato/modal-comfyui-mmh3/releases/latest) and unzip it. Then:
+
 ```bash
 ./comfyui.sh start     # macOS / Linux
 comfyui.bat start      # Windows
