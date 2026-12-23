@@ -1,5 +1,5 @@
 [project]
-name = "modal-comfyui-forge"
+name = "modal-comfyui-mmh3"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
