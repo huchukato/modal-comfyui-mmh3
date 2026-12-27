@@ -12,6 +12,10 @@ interactive ComfyUI on [Modal](https://modal.com) — QwenVL-Mod + MiniMax H3
 video+audio with Qwen3.5 auto-prompting, same node packs and models as the
 RunPod template, in your browser, billed per GPU-second.
 
+> Want the headless worker instead — same ComfyUI driven by the ForgeHub API
+> protocol (`POST /run` + `GET /status`), for [ForgeHub](https://github.com/huchukato/ForgeHub)?
+> That's [`huchukato/comfyui-modal-serverless`](https://github.com/huchukato/comfyui-modal-serverless).
+
 ---
 
 ## 🚀 Quick Start
